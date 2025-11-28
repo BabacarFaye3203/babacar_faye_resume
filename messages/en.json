@@ -1,0 +1,47 @@
+{
+  "page": {
+    "title": "Backend Java Developer | Spring Boot & Angular",
+    "desc": "Building secure, scalable and reliable applications with Java, Spring Boot, and modern web technologies.",
+    "ABOUT": "About",
+    "EXPERIENCE": "Experiences",
+    "PROJECTS": "Projects",
+    "SKILLS": "Skills"
+  },
+
+  "about_me": {
+    "description1": "I am a passionate backend developer with a strong academic background in computer science and currently a Master’s student in Artificial Intelligence & Digital Computing at Université Sultan Moulay Slimane.",
+    "description2": "I specialize in Java, Spring Boot (MVC, Data, Security, Cloud), and Angular to build robust, secure, and scalable applications. After a 3-month internship, I joined CodingArt as a Backend Java Developer, where I strengthened my skills in REST APIs, microservices, authentication with Spring Security & JWT, and frontend integration with Angular.",
+    "description3": "Driven by continuous improvement and technical challenges, I focus on writing clean, maintainable, and efficient code. I aim to contribute to impactful projects while growing toward a Software Engineer / Development Engineer position."
+  },
+
+  "contacts": {
+    "github": "View my GitHub",
+    "linkedin": "Connect with me on LinkedIn",
+    "instagram": "Follow me on Instagram",
+    "gmail": "Contact me on Gmail"
+  },
+
+  "table": {
+    "All_Projects": "All Projects",
+    "year": "Year",
+    "project": "Project",
+    "build_with": "Built with",
+    "made_at": "Made at",
+    "link": "Link"
+  },
+
+  "footer": {
+    "copyright": "© 2025 Babacar Faye. All rights reserved."
+  },
+
+  "language": {
+    "English": "English",
+    "French": "French"
+  },
+
+  "part": {
+    "View_Full_Project_Archive": "View Full Project Archive",
+    "View_Full_Resume": "View Full Resume",
+    "my_posts": "My posts"
+  }
+}

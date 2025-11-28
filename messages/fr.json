@@ -1,0 +1,47 @@
+{
+  "page": {
+    "title": "Développeur Backend Java | Spring Boot & Angular",
+    "desc": "Je conçois des applications sécurisées, performantes et évolutives grâce à Java, Spring Boot et aux technologies web modernes.",
+    "ABOUT": "À propos",
+    "EXPERIENCE": "Expériences",
+    "PROJECTS": "Réalisations",
+    "SKILLS": "Compétences"
+  },
+
+  "about_me": {
+    "description1": "Je suis un développeur backend passionné avec un solide parcours académique en informatique et actuellement étudiant en Master Intelligence Artificielle & Informatique Digitale à l’Université Sultan Moulay Slimane.",
+    "description2": "Spécialisé en Java et Spring (Boot, MVC, Data, Security, Cloud), je conçois des applications robustes, sécurisées et évolutives. Après un stage de 3 mois, j’ai rejoint CodingArt comme Développeur Backend Java, où j'ai renforcé mon expertise en création d’API REST, microservices, sécurité (Spring Security & JWT) ainsi qu’en intégration front-end avec Angular.",
+    "description3": "Motivé par les défis techniques et l'amélioration continue, je privilégie un code propre, maintenable et conforme aux bonnes pratiques. Mon objectif est de contribuer à des projets innovants tout en évoluant vers un rôle d’ingénieur logiciel."
+  },
+
+  "footer": {
+    "copyright": "© 2025 Babacar Faye. Tous droits réservés."
+  },
+
+  "table": {
+    "All_Projects": "Tous les projets",
+    "year": "Année",
+    "project": "Projet",
+    "build_with": "Construit avec",
+    "made_at": "Réalisé chez",
+    "link": "Lien"
+  },
+
+  "contacts": {
+    "github": "Voir mon GitHub",
+    "linkedin": "Connectez-vous sur LinkedIn",
+    "instagram": "Suivez-moi sur Instagram",
+    "gmail": "Me contacter par Gmail"
+  },
+
+  "language": {
+    "English": "Anglais",
+    "French": "Français"
+  },
+
+  "part": {
+    "View_Full_Project_Archive": "Voir l’archive complète des projets",
+    "View_Full_Resume": "Voir le CV complet",
+    "my_posts": "Mes articles"
+  }
+}
